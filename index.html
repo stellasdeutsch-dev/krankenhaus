@@ -500,7 +500,7 @@ footer{padding:24px 0 40px;text-align:center;color:var(--mute);font-size:11px;fo
       <div class="cres" id="cres">
         <div class="w">die Kopfschmerzen</div>
         <div class="t">головная боль</div>
-        <div class="s">Ich habe Kopfschmerzen. — У меня болит голова.</div>
+        <div class="s">Ich habe Kopfschmerzen. У меня болит голова.</div>
       </div>
       <div class="cnote">
         <b>Методическая деталь:</b> по-русски мы говорим «болит голова» — подлежащее «голова».
@@ -558,7 +558,7 @@ footer{padding:24px 0 40px;text-align:center;color:var(--mute);font-size:11px;fo
       <div class="lead">Шесть фраз, которые нужно знать наизусть. Их произносят под стрессом — учите вслух, не глазами.</div>
       <div class="sosnum">
         <div class="n">112</div>
-        <div class="c">Единый номер экстренных служб в Германии, ЕС и Австрии</div>
+        <div class="c">Единый номер экстренных служб в Германии, Австрии и всём ЕС</div>
       </div>
       <div id="sosHost"></div>
     </div>
@@ -968,7 +968,7 @@ document.addEventListener('click',e=>{
     cp1.animate([{transform:'translateX(-8px)',opacity:.4},{transform:'none',opacity:1}],{duration:320,easing:'cubic-bezier(.22,1,.36,1)'});
     const word='die '+cur+'schmerzen';
     res.innerHTML=`<div class="w">${word}</div><div class="t">${STEM_RU[cur]}</div>
-      <div class="s">Ich habe ${cur}schmerzen. — ${STEM_SENT[cur]}</div>`;
+      <div class="s">Ich habe ${cur}schmerzen. ${STEM_SENT[cur]}</div>`;
     res.animate([{transform:'scale(.97)',opacity:.6},{transform:'none',opacity:1}],{duration:340,easing:'cubic-bezier(.22,1,.36,1)'});
   }
   STEMS.forEach((s,i)=>{
