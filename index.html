@@ -702,7 +702,7 @@ body{background:linear-gradient(rgba(241,243,248,.45),rgba(241,243,248,.45)),var
       <div class="cres" id="cres">
         <div class="w">die Kopfschmerzen</div>
         <div class="t">головная боль</div>
-        <div class="s">Ich habe Kopfschmerzen. — У меня болит голова.</div>
+        <div class="s">Ich habe Kopfschmerzen. У меня болит голова.</div>
       </div>
       <div class="cnote">
         <b>Методическая деталь:</b> по-русски мы говорим «болит голова» — подлежащее «голова».
@@ -1172,7 +1172,7 @@ document.addEventListener('click',e=>{
     cp1.animate([{transform:'translateX(-8px)',opacity:.4},{transform:'none',opacity:1}],{duration:320,easing:'cubic-bezier(.22,1,.36,1)'});
     const word='die '+cur+'schmerzen';
     res.innerHTML=`<div class="w">${word}</div><div class="t">${STEM_RU[cur]}</div>
-      <div class="s">Ich habe ${cur}schmerzen. — ${STEM_SENT[cur]}</div>`;
+      <div class="s">Ich habe ${cur}schmerzen. ${STEM_SENT[cur]}</div>`;
     res.animate([{transform:'scale(.97)',opacity:.6},{transform:'none',opacity:1}],{duration:340,easing:'cubic-bezier(.22,1,.36,1)'});
   }
   STEMS.forEach((s,i)=>{
